@@ -29,3 +29,5 @@ scripts/plot_imaging.py 可把功率图和检测点绘成带标记的距离–�
 - [实板 FFT/CFAR 逐点复算结果](evidence/offline_crosscheck.json)
 
 重新构建 PS 程序时，从发布件中的 radar_imaging.hdf 使用 Xilinx SDK 2018.3 生成 ps7_cortexa9_0 standalone BSP，将生成的 include 和 lib 放入本项目 bsp/，创建 hardware/ 后运行 scripts/build_live.py。成像位流和与板卡匹配的 QSPI FSBL 随发布件提供。用 Bootgen 依次打包 [bootloader] FSBL、radar_imaging.bit 和 radar_imaging_ps.elf。
+
+离线复算和 FFT 仿真向量依赖 NumPy，绘图另需 Matplotlib，可用 python -m pip install numpy matplotlib 安装。仿真脚本会使用仓库归档的 11 月 19 日十帧 I/Q 作为参考输入。

@@ -9,6 +9,8 @@ def rev(n,b):
 rr=np.array([rev(i,9) for i in range(512)])
 dd=np.array([rev(i,5) for i in range(32)])
 source=r.parent/'radar_spi_header_only_20261119/evidence/spi_only_real_20261119_154059'
+if not source.is_dir():
+ source=r.parent/'radar_spi_four_wire/evidence/spi_only_real_20261119_154059'
 for j in range(11):
  if j==0:
   k=np.arange(512)[None,:];m=np.arange(32)[:,None]
