@@ -1,0 +1,21 @@
+{
+  "boot_sha256": "1277f738a5519d29aed47cf20da5063346d63b14380fde7e454df0f6cb0a4b6d",
+  "image_bytes": 13442064,
+  "program_bytes": 13500416,
+  "partitions": [
+    {
+      "load_address": "0x0",
+      "size": 65544
+    },
+    {
+      "load_address": "0x0",
+      "size": 13321408
+    },
+    {
+      "load_address": "0x100000",
+      "size": 49168
+    }
+  ],
+  "program_sha256": "2779a3ff85384c2cd76f9bc842cdb2d71a0f285b2482e432b69ac5c05f82e4eb",
+  "rollback_sha256": "f5d914c3156b94abdf0853cb1781ea1f8a9d8c1c4d6e45027d86eedb56008867"
+}

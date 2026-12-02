@@ -1,0 +1,27 @@
+{
+  "port": "COM16",
+  "frames": [
+    {
+      "seq": 3,
+      "beam": 9,
+      "raw_bytes": 47136,
+      "fft_cells": 16384,
+      "power_max": 2692,
+      "hits": 4,
+      "exported": 4
+    },
+    {
+      "seq": 4,
+      "beam": 9,
+      "raw_bytes": 47136,
+      "fft_cells": 16384,
+      "power_max": 2512,
+      "hits": 3,
+      "exported": 3
+    }
+  ],
+  "passed": true,
+  "banner": "Z100 QSPI 2D FFT / PS CFAR / MCU v0.7.0",
+  "status_queries_ok": 3,
+  "prime": "PRIME COMPLETE flags=0002"
+}

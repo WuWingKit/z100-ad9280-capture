@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Z100 雷达测量台</title>
+  <link href="/style.css" rel="stylesheet">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><span class="mark" aria-hidden="true">Z</span><span>SWU24级学行班 · 信号处理第三组</span></div>
+    <div id="connection" class="connection"><span></span>正在连接</div>
+  </header>
+  <main>
+    <section class="intro">
+      <div>
+        <h1>Z100 雷达测量台</h1>
+        <p>二维 FFT 距离–多普勒成像</p>
+      </div>
+      <div class="controls">
+        <label class="continuous"><input id="continuous" type="checkbox">连续测量</label>
+        <button id="start" type="button" disabled>开始测量</button>
+        <button id="stop" type="button" disabled>停止</button>
+      </div>
+    </section>
+    <div class="status" id="status" role="status">等待本地串口服务</div>
+    <section class="readouts" aria-label="当前帧信息">
+      <div><span>帧序号</span><strong id="sequence">—</strong></div>
+      <div><span>波束 / 标称角度</span><strong id="beam">—</strong></div>
+      <div><span>CFAR 检测点</span><strong id="hits">—</strong></div>
+      <div><span>测量耗时</span><strong id="elapsed">—</strong></div>
+    </section>
+    <div class="panels">
+      <section class="panel">
+        <div class="panel-head">
+          <div><h2>距离–多普勒功率图</h2><p>512 × 32 · 横轴距离 bin · 纵轴多普勒 bin</p></div>
+          <label class="overlay"><input id="overlay" type="checkbox" checked>标记 CFAR 点</label>
+        </div>
+        <div class="chart" id="chart">
+          <canvas id="heatmap" aria-label="距离–多普勒功率热图"></canvas>
+          <p id="empty">点击「开始测量」读取雷达数据</p>
+        </div>
+        <div class="plot-footer">
+          <span id="cursor">将鼠标移到图中查看 bin 功率</span>
+          <div class="legend"><span>低</span><div></div><span>高</span><span>dB</span></div>
+        </div>
+      </section>
+      <section class="panel detections">
+        <div class="panel-head"><div><h2>CFAR 检测点</h2><p id="frame-time">等待首帧数据</p></div></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>距离 bin</th><th>多普勒 bin</th><th>功率</th></tr></thead>
+            <tbody id="points"><tr><td colspan="3" class="no-data">暂无检测点</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

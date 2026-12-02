@@ -1,0 +1,16 @@
+[
+  {
+    "frame_seq": 3,
+    "beam": 9,
+    "fft_cells": 16384,
+    "fft_differences": 0,
+    "cfar_match": true
+  },
+  {
+    "frame_seq": 4,
+    "beam": 9,
+    "fft_cells": 16384,
+    "fft_differences": 0,
+    "cfar_match": true
+  }
+]
