@@ -1,5 +1,8 @@
 # Z100：CORDIC 发波、AD 采集与串口波形/频谱测量台
 
+> **公开版本收尾（2026-12-09）**。本仓库保留访问并保持未归档状态，停止持续公开更新。[旧版 FPGA、雷达 MCU、下载件及匹配版本索引](docs/PUBLIC_HANDOFF.md)。
+
+
 ## 最新：四线SPI主从改版，已完成真实采集联调（2026-11-19）
 
 [Release及完整下载](https://github.com/WuWingKit/z100-ad9280-capture/releases/tag/v0.7.0-spi-four-wire-20261119) · [MCU、FPGA与PS源码](projects/radar_spi_four_wire/) · [飞书进度报告](https://scnk2ajxowqf.feishu.cn/docx/KmGMdcwLgoUDa8x2wbrckl13nxb)

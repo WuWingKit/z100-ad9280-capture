@@ -1,5 +1,8 @@
 # Z100 FPGA Acquisition, DDR Storage & FFT Testbed
 
+> **Final public handoff (2026-12-09).** This repository remains available and unarchived for reference. Regular public updates end here. [Z100 FPGA and radar MCU source, downloads and tested version pairs](docs/PUBLIC_HANDOFF.md).
+
+
 ## Current: four-wire SPI master/slave — board tested (2026-11-19)
 
 [Release / complete downloads](https://github.com/WuWingKit/z100-ad9280-capture/releases/tag/v0.7.0-spi-four-wire-20261119) · [MCU + FPGA + PS source](projects/radar_spi_four_wire/) · [Progress report / 飞书文档](https://scnk2ajxowqf.feishu.cn/docx/KmGMdcwLgoUDa8x2wbrckl13nxb)
