@@ -1,5 +1,9 @@
 # Z100 FPGA Acquisition, DDR Storage & FFT Testbed
 
+## Turntable scan
+
+The host coordinates the group's STM32 turntable with Z100 QSPI imaging. It records one verified range–Doppler frame and its CFAR detections at each settled turntable angle. [Setup and scan guide](projects/radar_imaging_qspi/TURNTABLE.md) · [Turntable firmware](https://github.com/3263401045-wq/28generator_table)
+
 ## Current: four-wire SPI master/slave — board tested (2026-11-19)
 
 [Release / complete downloads](https://github.com/WuWingKit/z100-ad9280-capture/releases/tag/v0.7.0-spi-four-wire-20261119) · [MCU + FPGA + PS source](projects/radar_spi_four_wire/) · [Progress report / 飞书文档](https://scnk2ajxowqf.feishu.cn/docx/KmGMdcwLgoUDa8x2wbrckl13nxb)
